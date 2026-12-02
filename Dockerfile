@@ -1,5 +1,5 @@
 # Stage 1: application build
-FROM golang:1.25 AS builder
+FROM golang:1.26 AS builder
 
 # Set working directory inside the container
 WORKDIR /app
